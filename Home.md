@@ -1,0 +1,2 @@
+Welcome to the JellOS wiki!
+Hopefully this will be well-maintained as I explore introductory OS development. This will primarily serve as documentation for myself if I'm coming back to relearn some things or glance back on general progress.
